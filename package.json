@@ -1,0 +1,9 @@
+{
+  "name": "online-courses-api",
+  "scripts": {
+    "start": "json-server --watch db.json --port ${PORT:-3000} --host 0.0.0.0"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0-beta.3"
+  }
+}
